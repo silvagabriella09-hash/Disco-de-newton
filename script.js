@@ -12,17 +12,19 @@ const cores = [
 
 let indice = 0;
 
-function trocarCor() {
+function trocarCor(){
+
     rgb.style.background = cores[indice];
-    rgb.style.boxShadow = `0 0 50px ${cores[indice]}`;
+    rgb.style.boxShadow = `0 0 60px ${cores[indice]}`;
 
     indice++;
 
-    if (indice >= cores.length) {
+    if(indice >= cores.length){
         indice = 0;
     }
+
 }
 
 trocarCor();
 
-setInterval(trocarCor, 1000);
+setInterval(trocarCor,1000);
